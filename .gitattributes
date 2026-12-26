@@ -1,0 +1,4 @@
+# 统一换行格式，避免别人下载后格式错乱
+* text=auto
+*.ps1 text eol=crlf
+*.cmd text eol=crlf

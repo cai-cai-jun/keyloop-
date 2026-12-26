@@ -1,0 +1,9 @@
+# 每个玩家自己的键位设置
+settings.json
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+*.user
+Thumbs.db
+desktop.ini
